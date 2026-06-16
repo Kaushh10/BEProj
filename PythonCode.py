@@ -8,15 +8,15 @@ from flask import Flask, Response
 from twilio.rest import Client
 
 # Twilio Credentials
-TWILIO_SID = "AC3b32ef937965b8362c72489f3ceffa56"
-TWILIO_AUTH_TOKEN = "df99bcad09cf4533437a27f82b46b3c6"
-TWILIO_PHONE_NUMBER = "+15306434418"
-RECIPIENT_PHONE_NUMBER =  "+919175047704"
+TWILIO_SID = "XXXXXXXXXXXX"
+TWILIO_AUTH_TOKEN = "xxxxxxxxxxx"
+TWILIO_PHONE_NUMBER = "twilio_phone"
+RECIPIENT_PHONE_NUMBER =  "receiver_phone"
 
 # Email Credentials
-EMAIL_SENDER = "mli491587@gmail.com"
-EMAIL_PASSWORD = "wqen yqil ouih alvt"
-EMAIL_RECEIVER = "mihirlimaye2021.etc@mmcoe.edu.in"
+EMAIL_SENDER = "yourgmail.com"
+EMAIL_PASSWORD = "yourpassword"
+EMAIL_RECEIVER = "receivermail.com"
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
 
